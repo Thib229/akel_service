@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À Propos - Akel Service</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">Akel Service</div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="produits.html">Produits</a></li>
+                <li><a href="apropos.html" class="active">À Propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Spécialiste des huiles moteurs</h1>
+            <p>Voitures et Motos - Performance et Longévité garanties</p>
+        </div>
+    </section>
+
+    <!-- Qui sommes-nous -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-intro">
+                <h2 class="section-title">Qui sommes-nous ?</h2>
+                <p class="intro-text">Akel Service est une entreprise familiale dédiée à la distribution d'huiles moteur pour véhicules légers et deux-roues. Depuis notre création, nous sélectionnons des lubrifiants auprès de fournisseurs certifiés pour offrir performance, longévité moteur et conformité aux recommandations constructeurs.</p>
+            </div>
+
+            <div class="expertise-block">
+                <h3 class="subsection-title">Notre expertise</h3>
+                <p>Nos techniciens maîtrisent les spécifications SAE, ACEA, API et les normes constructeurs (BMW, Mercedes, Peugeot, Honda, Yamaha, etc.). Nous aidons les particuliers et les professionnels (garages, ateliers, motards) à choisir l'huile adaptée à leur usage — ville, route, conduite sportive ou charge lourde.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-box">
+                    <div class="service-icon-box">💡</div>
+                    <h4>Conseil personnalisé</h4>
+                    <p>Avant chaque recommandation, nous prenons en compte le modèle, l'année, le kilométrage et le type d'utilisation pour proposer l'huile optimale.</p>
+                </div>
+                <div class="service-box">
+                    <div class="service-icon-box">✅</div>
+                    <h4>Produits certifiés</h4>
+                    <p>Tous nos produits sont accompagnés de fiches techniques et de certificats garantissant leur conformité et leur qualité.</p>
+                </div>
+                <div class="service-box">
+                    <div class="service-icon-box">🚚</div>
+                    <h4>Livraison et service</h4>
+                    <p>Livraison rapide, emballages sûrs et service après-vente réactif : nous accompagnons chaque commande jusqu'à satisfaction.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission -->
+    <section class="mission-section">
+        <div class="container">
+            <div class="mission-content">
+                <div class="mission-text">
+                    <h2 class="section-title">Notre mission</h2>
+                    <p class="mission-description">Offrir aux conducteurs les meilleurs lubrifiants pour préserver la fiabilité et la performance des moteurs tout en proposant des conseils techniques clairs et simples à comprendre.</p>
+                </div>
+                <div class="values-box">
+                    <h3>Nos valeurs</h3>
+                    <ul class="values-list">
+                        <li><span class="value-icon">🔍</span> Transparence sur la qualité et l'origine des produits</li>
+                        <li><span class="value-icon">🎯</span> Conseils techniques indépendants et objectifs</li>
+                        <li><span class="value-icon">🌱</span> Respect des normes environnementales et sécurité</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nos gammes -->
+    <section class="gammes-section">
+        <div class="container">
+            <h2 class="section-title">Nos gammes d'huiles</h2>
+            <p class="section-intro">Nous proposons une sélection complète d'huiles moteur adaptées à tous les besoins :</p>
+
+            <div class="gammes-grid">
+                <article class="gamme-card">
+                    <div class="gamme-icon">⚡</div>
+                    <h3>Huiles synthétiques</h3>
+                    <p>Formulations performantes pour optimiser la protection et réduire l'usure, idéales pour moteurs modernes et utilisation intensive.</p>
+                </article>
+
+                <article class="gamme-card">
+                    <div class="gamme-icon">🔧</div>
+                    <h3>Huiles semi-synthétiques</h3>
+                    <p>Bon compromis entre protection et coût — adaptées aux véhicules récents à kilométrage moyen.</p>
+                </article>
+
+                <article class="gamme-card">
+                    <div class="gamme-icon">🛢️</div>
+                    <h3>Huiles minérales</h3>
+                    <p>Solution économique pour véhicules plus anciens ou usages basiques, en respectant les préconisations constructeurs.</p>
+                </article>
+
+                <article class="gamme-card">
+                    <div class="gamme-icon">🏍️</div>
+                    <h3>Huiles pour motos</h3>
+                    <p>Huiles spécifiques pour moteurs et transmissions de motos, y compris les formules 4T et huiles pour boîte/twin-clutch.</p>
+                </article>
+            </div>
+
+            <p class="note-box">📋 Chaque produit est accompagné de sa fiche technique (viscosité SAE, spécifications API/ACEA, approbations constructeur).</p>
+        </div>
+    </section>
+
+    <!-- Guide de choix -->
+    <section class="guide-section">
+        <div class="container">
+            <h2 class="section-title">Comment choisir la bonne huile ?</h2>
+            
+            <div class="guide-steps">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Vérifiez le manuel constructeur</h3>
+                    <p>Le manuel indique la viscosité recommandée (ex: 5W-30) et les spécifications (ex: API SN, ACEA C3). Respectez ces recommandations pour préserver les garanties et la longévité du moteur.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Choisissez selon l'usage</h3>
+                    <ul class="usage-list">
+                        <li><strong>Usage urbain :</strong> privilégier une huile offrant une bonne protection au démarrage</li>
+                        <li><strong>Usage autoroute et charges lourdes :</strong> formules synthétiques haute température</li>
+                        <li><strong>Moto sportive :</strong> huiles spécifiques à plus haute stabilité thermique</li>
+                    </ul>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Viscosité et température</h3>
+                    <p>Exemple : <strong>5W-30</strong> signifie viscosité d'hiver 5 et viscosité à chaud 30 — plus le premier chiffre est bas, meilleure est la fluidité au démarrage par temps froid.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Intervalle de vidange</h3>
+                    <p>Respectez l'intervalle constructeur et tenez compte de l'utilisation sévère (courts trajets, remorquage), qui peut raccourcir la durée de vie de l'huile.</p>
+                </div>
+            </div>
+
+            <div class="viscosity-guide">
+                <h4>📊 Guide simplifié de viscosité</h4>
+                <div class="viscosity-items">
+                    <div class="viscosity-item">
+                        <strong>0W-20 / 5W-20</strong>
+                        <span>Moteurs récents, économie de carburant</span>
+                    </div>
+                    <div class="viscosity-item">
+                        <strong>5W-30 / 10W-40</strong>
+                        <span>Polyvalent pour la plupart des véhicules</span>
+                    </div>
+                    <div class="viscosity-item">
+                        <strong>20W-50</strong>
+                        <span>Moteurs anciens ou forte chauffe</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qualité et certifications -->
+    <section class="qualite-section">
+        <div class="container">
+            <h2 class="section-title">Qualité et certifications</h2>
+            <p class="section-intro">Nous travaillons uniquement avec des fournisseurs qui respectent les normes internationales :</p>
+
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <div class="cert-badge">API</div>
+                    <p>American Petroleum Institute</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-badge">ACEA</div>
+                    <p>European Automobile Manufacturers' Association</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-badge">OEM</div>
+                    <p>Approvals constructeur (BMW, VW, Mercedes...)</p>
+                </div>
+            </div>
+
+            <p class="quality-text">Nos produits sont testés en laboratoire et contrôlés avant expédition. Sur demande, nous fournissons les FDS et les fiches techniques détaillées.</p>
+        </div>
+    </section>
+
+    <!-- Environnement -->
+    <section class="durabilite-section">
+        <div class="container">
+            <div class="durabilite-content">
+                <div class="eco-icon">🌍</div>
+                <h2 class="section-title">Engagements environnementaux</h2>
+                <p>Nous favorisons des emballages recyclables et des formules qui contribuent à l'efficacité énergétique du véhicule. Nous sensibilisons aussi nos clients sur le traitement responsable des huiles usagées.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section-page">
+        <div class="container">
+            <h2 class="section-title">Questions fréquentes</h2>
+            
+            <div class="faq-accordion">
+                <div class="faq-item-page">
+                    <h3>❓ Quelle huile pour ma voiture récente ?</h3>
+                    <p>Reportez-vous au manuel et choisissez la viscosité et les normes constructeur indiquées ; contactez-nous si vous avez un doute.</p>
+                </div>
+
+                <div class="faq-item-page">
+                    <h3>❓ Puis-je mélanger deux huiles différentes ?</h3>
+                    <p>Mélanger n'est pas recommandé sauf en dépannage ; les formulations peuvent être incompatibles et diminuer la protection.</p>
+                </div>
+
+                <div class="faq-item-page">
+                    <h3>❓ Que faire de l'huile usagée ?</h3>
+                    <p>Confiez-la à un point de collecte agréé ou à votre garage — ne la jetez jamais dans la nature.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section class="temoignages-section">
+        <div class="container">
+            <h2 class="section-title">Ce que disent nos clients</h2>
+            
+            <div class="temoignages-grid">
+                <blockquote class="testimonial-card">
+                    <div class="quote-icon">💬</div>
+                    <p>« Service rapide et conseils précis — mon moteur tourne plus rond depuis la vidange. »</p>
+                    <footer>— Julien, Particulier</footer>
+                </blockquote>
+
+                <blockquote class="testimonial-card">
+                    <div class="quote-icon">💬</div>
+                    <p>« Fournisseur fiable pour notre atelier mécanique. Produits conformes et livraison ponctuelle. »</p>
+                    <footer>— Garage AutoPlus</footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Équipe -->
+    <section class="equipe-section">
+        <div class="container">
+            <h2 class="section-title">Notre équipe</h2>
+            <p class="team-description">Une équipe de techniciens et conseillers passionnés par la mécanique et la lubrification. Nous formons régulièrement nos collaborateurs aux dernières normes et innovations produit.</p>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Besoin d'un conseil personnalisé ?</h2>
+            <p>Nous aidons à choisir l'huile idéale pour votre véhicule. Envoyez-nous la marque, le modèle, l'année et le kilométrage.</p>
+            <a href="contact.html" class="cta-button">Contacter l'équipe</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Akel Service</h3>
+                <p>Votre spécialiste en lubrifiants moto et voiture à Cotonou</p>
+            </div>
+            <div class="footer-section">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="produits.html">Produits</a></li>
+                    <li><a href="apropos.html">À Propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>📱 +229 62 80 30 08</p>
+                <p>📍 Akorgbato, Cotonou</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Akel Service. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
